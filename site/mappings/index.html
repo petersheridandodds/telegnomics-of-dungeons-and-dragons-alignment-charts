@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappings</title>
+<meta name="description" content="Frameworks for people and characters mapped into the Ousiome and the Archetypome: Dungeons &amp; Dragons first.">
+<script>
+(function () {
+  try {
+    var saved = window.localStorage.getItem("telegnomics-theme");
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  } catch (error) {
+    // No saved theme: follow the device.
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/telegnomics.css">
+<link rel="stylesheet" href="../assets/mappings.css">
+</head>
+<body data-part="mappings" data-view="basic" data-order="component" data-kind="" data-root="../" data-offline="true" data-address="query">
+<main class="page indexpage">
+
+<header class="topbar">
+  <div class="brand"><a class="brand-main" href="../index.html">Telegnomics</a></div>
+  <nav class="chips" aria-label="Sections">
+  </nav>
+  <div class="controls">
+    <div class="viewtoggle" role="group" aria-label="Level of detail">
+      <button type="button" id="view-basic" data-set-view="basic" aria-pressed="true">Basic</button>
+      <button type="button" id="view-advanced" data-set-view="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <button type="button" class="themebutton" id="theme-button" aria-label="Change colour theme">Theme: auto</button>
+  </div>
+</header>
+
+<section class="intro"><h1>Mappings</h1><p>Other ways of sorting people and characters, mapped into the Ousiome and the Archetypome. Each framework is read in its own words, by more than one judge, and placed in the same space as the words and the characters.</p></section>
+<div class="cards main-cards">
+<a href="../mappings/dungeons-and-dragons/index.html"><b>Dungeons &amp; Dragons</b><span>The alignment chart, Law ⇔ Chaos across and Evil ⇔ Good up, is the structure-danger plane of the archetypes, turned a quarter.</span></a>
+<div class="card-coming"><b>Cipolla’s laws of human stupidity</b><span>Four kinds of people on two axes, matched to power and goodness. To come.</span></div>
+<div class="card-coming"><b>Myers-Briggs</b><span>The sixteen types, from their descriptions alone. To come.</span></div>
+<div class="card-coming"><b>The Big Five</b><span>Openness, conscientiousness, extraversion, agreeableness, and neuroticism. To come.</span></div>
+<div class="card-coming"><b>HEXACO</b><span>Six factors of personality. To come.</span></div>
+</div>
+
+<footer class="foot">
+  <div>Frameworks for people and characters, read in their own words by three LLM judges and placed in the archetype space of 2,000 fictional characters.</div>
+  <div class="links">
+    <a href="https://compstorylab.org/archetypometrics/">Archetypometrics</a>
+    <a href="https://compstorylab.org/">Computational Story Lab</a>
+  </div>
+  <div>Telegnomics build 096, Mappings build 007, 2026-12-20.</div>
+</footer>
+
+</main>
+<script src="../assets/site.js"></script>
+<script src="../assets/mappings.js"></script>
+</body>
+</html>

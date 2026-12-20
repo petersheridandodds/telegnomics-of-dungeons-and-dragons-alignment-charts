@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dungeons &amp; Dragons · Mappings</title>
+<meta name="description" content="D&amp;D&#x27;s alignment chart is the structure-danger plane of the cube of meaning and archetypes, turned a quarter: an animation.">
+<script>
+(function () {
+  try {
+    var saved = window.localStorage.getItem("telegnomics-theme");
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  } catch (error) {
+    // No saved theme: follow the device.
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/telegnomics.css">
+<link rel="stylesheet" href="../../assets/mappings.css">
+</head>
+<body data-part="mappings" data-view="basic" data-order="component" data-kind="mapping" data-root="../../" data-offline="true" data-address="query">
+<main class="page storypage dndpage">
+
+<header class="topbar">
+  <div class="brand stacked"><a class="brand-over" href="../../index.html">Telegnomics:</a><a class="brand-main" href="../../mappings/index.html">Mappings</a></div>
+  <nav class="chips" aria-label="Sections">
+    <a href="../../mappings/index.html">Mappings</a>
+    <a href="../../mappings/dungeons-and-dragons/index.html">D&amp;D</a>
+    <a href="../../mappings/dungeons-and-dragons/analysis/index.html">Analysis</a>
+    <a href="../../mappings/dungeons-and-dragons/war-games/index.html">War games</a>
+    <a href="../../mappings/dungeons-and-dragons/alignment-chart/index.html">Alignment chart</a>
+    <a href="../../mappings/dungeons-and-dragons/sources/index.html">Sources</a>
+    <a href="../../mappings/dungeons-and-dragons/gygax-pairs/index.html">Gygax&#x27;s pairs</a>
+    <a href="../../mappings/dungeons-and-dragons/method/index.html">Method</a>
+  </nav>
+  <div class="controls">
+    <div class="viewtoggle" role="group" aria-label="Level of detail">
+      <button type="button" id="view-basic" data-set-view="basic" aria-pressed="true">Basic</button>
+      <button type="button" id="view-advanced" data-set-view="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <button type="button" class="themebutton" id="theme-button" aria-label="Change colour theme">Theme: auto</button>
+  </div>
+</header>
+
+<section class="story-head"><div class="eyebrow"><span class="kindlabel">Dungeons &amp; Dragons</span></div><h1 class="story-title">The alignment chart is a slice of meaning, turned</h1><p class="cube-lede">The middle slice of the cube of meaning and archetypes, the structure-danger plane, turned face on and a quarter turn clockwise, is a three-by-three chart that corresponds to D&amp;D's alignment chart.</p></section>
+<figure class="cube-plate"><svg id="cube-stage" data-analysis="../../mappings/dungeons-and-dragons/analysis/index.html" role="img" aria-label="Animation: the cube of meaning and archetypes becomes the rotated structure-danger plane, shown beside the D&amp;D alignment chart"></svg><div class="cube-controls"><button id="cube-play" type="button" aria-label="Play">Play</button><button id="cube-replay" type="button">Replay</button><input id="cube-scrub" type="range" min="0" max="1000" value="0" aria-label="Position in the animation"></div><p id="cube-step" aria-live="polite"></p></figure>
+<div class="cards main-cards cube-next">
+<a href="../../mappings/dungeons-and-dragons/analysis/index.html"><span class="kindlabel">Analysis</span><b>The analysis</b><span>Three language models read Gygax's (1976) and the Player's Handbook's (2000) alignment poles and place them in the archetype space of 2,000 characters. Told by scrolling.</span></a>
+<a href="../../mappings/dungeons-and-dragons/war-games/index.html"><span class="kindlabel">History</span><b>From war games to D&amp;D</b><span>Prussian wargames to <i>Chainmail</i>.</span></a>
+<a href="../../mappings/dungeons-and-dragons/alignment-chart/index.html"><span class="kindlabel">History</span><b>How the alignment chart grew</b><span>From <i>Chainmail</i>'s three boxes to the fifth edition, chart by chart.</span></a>
+<a href="../../mappings/dungeons-and-dragons/sources/index.html"><span class="kindlabel">Analysis</span><b>The two sources side by side</b><span>Gygax (1976) and the Player's Handbook (2000).</span></a>
+<a href="../../mappings/dungeons-and-dragons/gygax-pairs/index.html"><span class="kindlabel">Analysis</span><b>Gygax's thirteen antonym pairs</b><span>Each pair placed in archetype space.</span></a>
+<a href="../../mappings/dungeons-and-dragons/method/index.html"><span class="kindlabel">Method</span><b>How it was done</b><span>How the judges were asked, and what is computed.</span></a>
+</div>
+
+
+<footer class="foot">
+  <div>Frameworks for people and characters, read in their own words by three LLM judges and placed in the archetype space of 2,000 fictional characters.</div>
+  <div class="links">
+    <a href="https://compstorylab.org/archetypometrics/">Archetypometrics</a>
+    <a href="https://compstorylab.org/">Computational Story Lab</a>
+  </div>
+  <div>Telegnomics build 096, Mappings build 007, 2026-12-20.</div>
+</footer>
+
+</main>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/mappings-cube.js"></script>
+<script src="../../assets/mappings.js"></script>
+</body>
+</html>

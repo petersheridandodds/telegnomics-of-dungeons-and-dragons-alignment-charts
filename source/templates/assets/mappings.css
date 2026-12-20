@@ -1,0 +1,229 @@
+/* Mappings: additions to site.css for the Mappings pages (build/build_mappings.py).
+   Changes no Archetypome or Ousiome page: everything here is under the Mappings'
+   own classes. */
+
+:root {
+  --dnd-law: #3a3950;
+  --dnd-good: #b3162a;
+  --judge-chatgpt: #33367d;
+  --judge-claude: #b32121;
+  --judge-gemini: #3f6a78;
+  --dnd-cone-a: #faf7ee;
+  --dnd-cone-b: #f0ebdc;
+  --dnd-band: #e9e6f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --dnd-law: #d9d7ea;
+    --dnd-good: #ff6b6b;
+    --judge-chatgpt: #a3a8ff;
+    --judge-claude: #ff8a7a;
+    --judge-gemini: #7fc4d6;
+    --dnd-cone-a: #1c1c3d;
+    --dnd-cone-b: #24244a;
+    --dnd-band: #2a2950;
+  }
+}
+:root[data-theme="dark"] {
+  --dnd-law: #d9d7ea;
+  --dnd-good: #ff6b6b;
+  --judge-chatgpt: #a3a8ff;
+  --judge-claude: #ff8a7a;
+  --judge-gemini: #7fc4d6;
+  --dnd-cone-a: #1c1c3d;
+  --dnd-cone-b: #24244a;
+  --dnd-band: #2a2950;
+}
+
+/* judges: one colour and symbol each */
+.dnd-mark.j-chatgpt, .dnd-marker.j-chatgpt { fill: var(--judge-chatgpt); }
+.dnd-mark.j-claude, .dnd-marker.j-claude { fill: var(--judge-claude); }
+.dnd-mark.j-gemini, .dnd-marker.j-gemini { fill: var(--judge-gemini); }
+.dnd-symbols { position: absolute; width: 0; height: 0; }
+.dnd-judges { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font-size: 14px; color: var(--muted); margin: 10px 0; }
+.dnd-judge { display: inline-flex; gap: 6px; align-items: center; }
+.dnd-marker { width: 12px; height: 12px; }
+
+/* the story: the turning view stays in place while the steps scroll past */
+.oo-story { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 44px; align-items: start; }
+.oo-story-plot { position: sticky; top: 0; z-index: 5; background: var(--ground); padding: 8px 0 4px; }
+.oo-step { min-height: 62vh; display: grid; align-content: center; gap: 8px; max-width: 46ch; opacity: 0.35; transition: opacity 0.3s ease-out; cursor: pointer; }
+.oo-step.active, .oo-step-end { opacity: 1; cursor: auto; }
+.oo-step h2 { font-family: var(--display); font-weight: 700; font-size: clamp(24px, 5vw, 32px); line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+.oo-step p { margin: 0; font-size: 17px; line-height: 1.45; }
+.oo-step-end { min-height: 30vh; }
+@media (min-width: 900px) {
+  .oo-story { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+  .oo-story-plot { top: 12px; padding: 0; }
+  .oo-step { min-height: 78vh; }
+}
+.dnd-turn { width: min(100%, 50vh); margin: 0 auto; }
+@media (min-width: 900px) {
+  .dnd-turn { width: min(100%, 76vh); }
+}
+#dnd-turn-svg { display: block; width: 100%; height: auto; }
+.dnd-turn .dnd-judges { justify-content: center; margin: 4px 0 0; font-size: 13px; }
+@media (max-width: 899px) {
+  .dnd-turn .dnd-judges { display: none; }
+}
+.dnd-turn-head { display: flex; justify-content: center; margin-bottom: 6px; }
+.dnd-source-toggle { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.dnd-source-toggle button { font: inherit; font-size: 14px; padding: 5px 12px; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+.dnd-source-toggle button[aria-pressed="true"] { background: var(--ink); color: var(--ground); }
+
+.dnd-disc { fill: var(--tint); }
+.dnd-cage { fill: none; stroke: var(--rule); stroke-width: 0.8; }
+.dnd-drop { stroke: var(--muted); stroke-width: 0.9; stroke-dasharray: 3 3; }
+.dnd-axis-name { font-family: var(--display); font-weight: 600; }
+.dnd-chart-name { font-family: var(--display); font-style: italic; fill: var(--ink); }
+.dnd-pole-word { font-family: var(--display); font-weight: 700; }
+
+/* compasses */
+.dnd-cone-a { fill: var(--dnd-cone-a); }
+.dnd-cone-b { fill: var(--dnd-cone-b); }
+.dnd-cross { stroke: var(--rule); stroke-width: 0.8; }
+.dnd-band { fill: var(--dnd-band); stroke: var(--surface); stroke-width: 1; }
+.dnd-band.cardinal { fill: color-mix(in srgb, var(--band, var(--dnd-band)) 30%, var(--dnd-band)); }
+.dnd-ring-text { font-family: var(--display); font-weight: 600; fill: var(--ink); }
+.dnd-ousiome-text { font-family: var(--body); fill: var(--muted); }
+.dnd-end-word { font-family: var(--display); font-weight: 700; }
+
+.dnd-figure { margin: 0; }
+.dnd-figure-title { font-family: var(--display); font-weight: 700; font-size: 20px; display: flex; gap: 10px; align-items: center; margin-bottom: 4px; }
+.dnd-figure-title .letter { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; font-size: 0.8em; border: 1px solid var(--ink); background: var(--tint); }
+.dnd-compass { width: 100%; }
+.dnd-compass svg { display: block; width: 100%; height: auto; }
+.dnd-pair-of-compasses { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.dnd-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.dnd-grid .dnd-figure-title { font-size: 15px; }
+.dnd-group { font-family: var(--display); font-size: clamp(22px, 4vw, 28px); margin: 18px 0 8px; padding-top: 12px; border-top: 1px dotted var(--muted); }
+
+/* prose and tables */
+.dnd-prose { max-width: 68ch; font-size: 17px; line-height: 1.5; }
+.dnd-method h2 { font-family: var(--display); font-size: 22px; margin: 22px 0 4px; }
+.dnd-method p { margin: 0; }
+.dnd-source { margin-top: 18px; }
+.dnd-table-wrap { overflow-x: auto; }
+.dnd-table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.dnd-table th, .dnd-table td { padding: 5px 10px; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+.dnd-table th:first-child, .dnd-table td:first-child { text-align: left; }
+.dnd-table th { font-weight: 600; color: var(--muted); }
+.dnd-words { display: grid; gap: 8px 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin: 14px 0 6px; font-size: 15px; }
+.dnd-words b { font-family: var(--display); display: block; }
+.dnd-words span { color: var(--muted); }
+
+/* Mappings pages run in one column at every width */
+body[data-part="mappings"] .page { grid-template-columns: minmax(0, 1fr); }
+body[data-part="mappings"] .page > * { grid-column: 1 / -1; }
+
+/* ------------------------------------------------------------------------
+   The alignment chart's history (evolution.js) and the war-games history */
+
+:root {
+  --evo-box: #dff2f4;
+  --evo-pre: #ffd5d4;
+  --evo-edge: #2b2b2b;
+  --evo-ink: #262626;
+  --evo-absent: #b3b3b3;
+  --evo-grid: #6b6b6b;
+  --evo-disc: #bfbfbf;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --evo-box: #24465a;
+    --evo-pre: #5a2c3a;
+    --evo-edge: #c9c8dc;
+    --evo-ink: #ededf8;
+    --evo-absent: #5f5d80;
+    --evo-grid: #8d8bb0;
+    --evo-disc: #8f8daa;
+  }
+}
+:root[data-theme="dark"] {
+  --evo-box: #24465a;
+  --evo-pre: #5a2c3a;
+  --evo-edge: #c9c8dc;
+  --evo-ink: #ededf8;
+  --evo-absent: #5f5d80;
+  --evo-grid: #8d8bb0;
+  --evo-disc: #8f8daa;
+}
+
+.evo-panel { width: min(100%, 38vh); margin: 0 auto; }
+@media (min-width: 900px) {
+  .evo-panel { width: min(100%, 64vh); }
+}
+.evo-head { display: flex; gap: 10px; align-items: center; font-family: var(--display); font-weight: 700; font-size: clamp(17px, 2.4vw, 22px); margin-bottom: 2px; }
+.evo-head .letter { display: inline-grid; place-items: center; min-width: 1.45em; height: 1.45em; font-size: 0.8em; border: 1px solid var(--ink); background: var(--tint); }
+#evo-time { display: block; width: 100%; height: auto; margin-bottom: 4px; }
+#evo-chart { display: block; width: 100%; height: auto; }
+.evo-time-bar { fill: var(--rule); }
+.evo-time-range { fill: var(--muted); }
+.evo-time-tick { stroke: var(--muted); stroke-width: 0.5; }
+.evo-time-label { font-family: var(--body); font-size: 11px; fill: var(--muted); }
+.evo-label { font-family: var(--display); font-weight: 600; letter-spacing: 0.03em; }
+.evo-work { font-family: var(--display); }
+.evo-grid { stroke-width: 1; stroke-dasharray: 5 4; }
+.oo-step .evo-quote { font-family: var(--display); font-style: italic; color: var(--muted); }
+.oo-step ul.evo-list { margin: 0; padding-left: 1.1em; font-size: 16px; line-height: 1.4; }
+
+/* the composite: 3 x 3 with labels on a wide screen; small, unlabelled, five to a row on a narrow one */
+.evo-composite-wrap { margin: 28px 0 10px; padding-top: 14px; border-top: 1px dotted var(--muted); }
+.evo-composite-wrap h2 { font-family: var(--display); font-size: clamp(24px, 4vw, 32px); margin: 0 0 4px; }
+.evo-composite { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 28px; max-width: 980px; }
+.evo-cell { display: block; color: inherit; text-decoration: none; }
+.evo-cell svg { display: block; width: 100%; height: auto; }
+.evo-cell-title { display: flex; gap: 8px; align-items: center; font-family: var(--display); font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+.evo-cell-title .letter { display: inline-grid; place-items: center; min-width: 1.45em; height: 1.45em; font-size: 0.8em; border: 1px solid var(--ink); background: var(--tint); }
+.evo-cell:hover .evo-cell-title span:last-child, .evo-cell:focus .evo-cell-title span:last-child { text-decoration: underline; }
+.evo-cell-short { display: none; }
+@media (max-width: 699px) {
+  .evo-composite { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px 8px; }
+  .evo-cell-title { display: none; }
+  .evo-cell-short { display: block; text-align: center; font-size: 11px; line-height: 1.2; color: var(--muted); margin-top: 3px; }
+}
+
+/* war games: a column of dated entries */
+.wg-intro { max-width: 68ch; font-size: 17px; line-height: 1.5; }
+.wg-timeline { max-width: 820px; margin: 18px 0; border-left: 2px solid var(--rule); }
+.wg-entry { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 0 18px; padding: 10px 0 14px 16px; position: relative; }
+.wg-entry::before { content: ""; position: absolute; left: -6px; top: 18px; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+.wg-year { font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.3; }
+.wg-text h2 { font-family: var(--display); font-size: 22px; margin: 0 0 4px; line-height: 1.2; }
+.wg-text p { margin: 0 0 8px; font-size: 17px; line-height: 1.5; max-width: 62ch; }
+.wg-aside { font-size: 15px !important; color: var(--muted); border-left: 3px solid var(--rule); padding-left: 10px; }
+.wg-quote { font-family: var(--display); font-style: italic; }
+.wg-lineup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; max-width: 520px; margin: 6px 0 10px; }
+.wg-lineup div { border: 1px solid var(--evo-edge); padding: 8px 10px; font-size: 14px; }
+.wg-lineup div + div { border-left: 0; }
+.wg-lineup b { display: block; font-family: var(--display); letter-spacing: 0.04em; }
+.wg-lineup .law, .wg-lineup .chaos { background: var(--evo-pre); }
+.wg-lineup .neutral { background: var(--evo-box); }
+@media (max-width: 640px) {
+  .wg-entry { grid-template-columns: minmax(0, 1fr); }
+}
+.wg-sources { max-width: 68ch; font-size: 14px; color: var(--muted); margin-top: 18px; }
+.wg-sources li { margin-bottom: 4px; }
+
+/* the Monster Manual step: taller, so its discs grow over a longer scroll */
+.oo-step.evo-step-counted { min-height: 120vh; }
+.evo-count { font-family: var(--display); }
+.evo-note { font-size: 14px !important; color: var(--muted); }
+
+/* The D&D opener: the cube-to-chart animation (mappings-cube.js). The plate
+   keeps the paper's cream ground and dark ink in both themes, as a figure. */
+.cube-lede { max-width: 62ch; font-size: 18px; line-height: 1.45; color: var(--muted); margin: 10px 0 0; }
+.cube-plate { margin: 18px 0 8px; padding: 14px 16px 10px; background: #fffff5; color: #262626; border-radius: 10px; border: 1px solid var(--rule); }
+#cube-stage { display: block; width: 100%; height: auto; max-height: 76vh; font-family: var(--display); }
+.cube-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 8px; }
+.cube-controls button { font: 600 15px/1 var(--body); min-height: 44px; min-width: 44px; padding: 0 16px; border: 1px solid #6799bf; background: transparent; color: #262626; border-radius: 6px; cursor: pointer; }
+.cube-controls button:focus-visible, .cube-controls input:focus-visible { outline: 3px solid #6799bf; outline-offset: 2px; }
+.cube-controls input[type=range] { flex: 1 1 220px; accent-color: #6799bf; height: 44px; }
+#cube-step { margin: 4px 0 0; font-size: 15px; color: #595959; min-height: 1.5em; }
+.cube-next { margin-top: 22px; }
+.cube-next .kindlabel { display: block; margin-bottom: 2px; }
+
+/* How to cite the D&D mapping (its Zenodo archive), on the opener and the analysis */
+.cite-block { max-width: 68ch; margin: 28px 0 8px; font-size: 15px; }
+.cite-block h2 { font-family: var(--display); font-size: 22px; margin: 0 0 6px; }
+.cite-block pre { overflow-x: auto; font-size: 13px; background: var(--tint); padding: 10px 12px; border-radius: 6px; }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method · Dungeons &amp; Dragons · Mappings</title>
+<meta name="description" content="How three LLM judges placed D&amp;D&#x27;s alignment poles in archetype space, and what is computed from their answers.">
+<script>
+(function () {
+  try {
+    var saved = window.localStorage.getItem("telegnomics-theme");
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  } catch (error) {
+    // No saved theme: follow the device.
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../../assets/site.css">
+<link rel="stylesheet" href="../../../assets/telegnomics.css">
+<link rel="stylesheet" href="../../../assets/mappings.css">
+</head>
+<body data-part="mappings" data-view="basic" data-order="component" data-kind="mapping" data-root="../../../" data-offline="true" data-address="query">
+<main class="page dndpage">
+
+<header class="topbar">
+  <div class="brand stacked"><a class="brand-over" href="../../../index.html">Telegnomics:</a><a class="brand-main" href="../../../mappings/index.html">Mappings</a></div>
+  <nav class="chips" aria-label="Sections">
+    <a href="../../../mappings/index.html">Mappings</a>
+    <a href="../../../mappings/dungeons-and-dragons/index.html">D&amp;D</a>
+    <a href="../../../mappings/dungeons-and-dragons/analysis/index.html">Analysis</a>
+    <a href="../../../mappings/dungeons-and-dragons/war-games/index.html">War games</a>
+    <a href="../../../mappings/dungeons-and-dragons/alignment-chart/index.html">Alignment chart</a>
+    <a href="../../../mappings/dungeons-and-dragons/sources/index.html">Sources</a>
+    <a href="../../../mappings/dungeons-and-dragons/gygax-pairs/index.html">Gygax&#x27;s pairs</a>
+    <a href="../../../mappings/dungeons-and-dragons/method/index.html">Method</a>
+  </nav>
+  <div class="controls">
+    <div class="viewtoggle" role="group" aria-label="Level of detail">
+      <button type="button" id="view-basic" data-set-view="basic" aria-pressed="true">Basic</button>
+      <button type="button" id="view-advanced" data-set-view="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <button type="button" class="themebutton" id="theme-button" aria-label="Change colour theme">Theme: auto</button>
+  </div>
+</header>
+
+<section class="story-head"><div class="eyebrow"><span class="kindlabel">Dungeons &amp; Dragons</span></div><h1 class="story-title">How it was done</h1></section>
+<section class="dnd-prose dnd-method">
+<h2>The judges</h2><p>ChatGPT Astra 6 (High), Claude Fable 5.2 (High), Gemini 4 Neon (High), all run on 2026-12-01. Each judge was asked once per prompt.</p>
+<h2>What they were given</h2><p>The three primary archetype dimensions, each as a semantic differential between two archetypes with its descriptor words, a one-line gloss, and the traits most aligned with it, and the instruction that the three are orthogonal, so a vector has one component along each.</p>
+<h2>What they were asked</h2><p>For each pole (Law, Chaos, Good, Evil), to imagine the character described and give the vector from an average character to that character: Three signed components from -100 to 100, the largest set to ±100. Only the direction is used. For each of Gygax&#x27;s antonym pairs, the vector from one word&#x27;s character to the other&#x27;s.</p>
+<h2>Differentials</h2><p>A judge&#x27;s Law ⇔ Chaos is the difference of its unit Law and Chaos vectors, made unit length again; Evil ⇔ Good likewise. The judges&#x27; mean is the mean of their three unit differentials, made unit length. A differential has no direction: Both ends are drawn.</p>
+<h2>Angles</h2><p>A differential&#x27;s angle is its direction in the structure-danger plane: 0° along Traditionalist ⇔ Adventurer, 90° along Angel ⇔ Demon, taken between 0° and 180°.</p>
+<h2>Hero share</h2><p>The square of a unit differential&#x27;s Fool ⇔ Hero component: The part of its squared length out of the structure-danger plane.</p>
+<h2>Agreement</h2><p>The smallest cosine between any two judges&#x27; differentials. Leaving each judge out in turn, the mean angle of the other two shows how much one judge moves the result.</p>
+<h2>The chart&#x27;s orientation</h2><p>The alignment chart puts Good at the top and Lawful at the left. In archetype space that is Angel up and Traditionalist left: Looking along Fool ⇔ Hero, then turning the plane a quarter clockwise. It is a turn, not a mirror image.</p>
+<p class="sub">The prompts and every judge's answers are in the paper's supplementary material. Back to <a class="textlink" href="../../../mappings/dungeons-and-dragons/analysis/index.html">the analysis</a>.</p>
+</section>
+
+<footer class="foot">
+  <div>Frameworks for people and characters, read in their own words by three LLM judges and placed in the archetype space of 2,000 fictional characters.</div>
+  <div class="links">
+    <a href="https://compstorylab.org/archetypometrics/">Archetypometrics</a>
+    <a href="https://compstorylab.org/">Computational Story Lab</a>
+  </div>
+  <div>Telegnomics build 096, Mappings build 007, 2026-12-20.</div>
+</footer>
+
+</main>
+<script src="../../../assets/site.js"></script>
+<script src="../../../assets/mappings.js"></script>
+</body>
+</html>

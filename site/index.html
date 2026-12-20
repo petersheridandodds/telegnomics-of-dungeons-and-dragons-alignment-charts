@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegnomics</title>
+<meta name="description" content="Telegnomics: the Ousiome (meaning), the Archetypome (characters), and the Mythome (stories).">
+<script>
+(function () {
+  try {
+    var saved = window.localStorage.getItem("telegnomics-theme");
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  } catch (error) {
+    // No saved theme: follow the device.
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/telegnomics.css">
+</head>
+<body data-part="telegnomics" data-view="basic" data-order="component" data-kind="" data-root="" data-offline="true" data-address="query">
+<main class="page indexpage mainpage">
+
+<header class="topbar">
+  <div class="brand"><a class="brand-main" href="index.html">Telegnomics</a></div>
+  <nav class="chips" aria-label="Sections">
+    <a href="https://storylab.w3.uvm.edu/telegnomics/ousiome/">Ousiome</a>
+    <a href="https://storylab.w3.uvm.edu/telegnomics/archetypome/">Archetypome</a>
+    <a href="mappings/index.html">Mappings</a>
+  </nav>
+  <div class="controls">
+    <div class="viewtoggle" role="group" aria-label="Level of detail">
+      <button type="button" id="view-basic" data-set-view="basic" aria-pressed="true">Basic</button>
+      <button type="button" id="view-advanced" data-set-view="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <button type="button" class="themebutton" id="theme-button" aria-label="Change colour theme">Theme: auto</button>
+  </div>
+</header>
+
+<section class="intro"><h1>Telegnomics</h1><p>Knowing at a distance: measuring meaning, characters, and stories from afar and at scale.</p></section>
+<div class="cards main-cards big-three">
+<a href="https://storylab.w3.uvm.edu/telegnomics/ousiome/"><b>The Ousiome</b><span>Meaning. Where words sit in a space of essential meaning with three dimensions: power, danger, and structure.</span></a>
+<a href="https://storylab.w3.uvm.edu/telegnomics/archetypome/"><b>The Archetypome</b><span>Characters. Where fictional characters sit in a space of archetypes with six dimensions.</span></a>
+</div>
+<div class="cards-divider" role="separator"><span>Mappings</span></div>
+<div class="cards main-cards mapping-cards">
+<a href="mappings/index.html"><b>Mappings</b><span>Frameworks. Other ways of sorting people and characters, mapped into the Ousiome and the Archetypome, Dungeons &amp; Dragons first.</span></a>
+</div>
+
+<footer class="foot">
+  <div>From the Computational Story Lab.</div>
+  <div class="links">
+    <a href="https://compstorylab.org/">Computational Story Lab</a>
+  </div>
+  <div>Telegnomics build 096, Mappings build 007, 2026-12-20.</div>
+</footer>
+
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

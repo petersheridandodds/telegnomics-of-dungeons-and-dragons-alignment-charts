@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use these pages or data, please cite them as below.
+type: dataset
+title: "Telegnomics: Dungeons & Dragons alignment mapped into the dimensions of meaning and archetypes"
+version: "007"
+date-released: 2026-12-20
+license: "CC-BY-4.0"
+url: "https://storylab.w3.uvm.edu/telegnomics/mappings/dungeons-and-dragons/"
+repository-code: "https://github.com/petersheridandodds/telegnomics-of-dungeons-and-dragons-alignment-charts"
+authors:
+  - family-names: "Dodds"
+    given-names: "Peter Sheridan"
+    affiliation: "University of Vermont"
+keywords:
+  - "Dungeons & Dragons"
+  - "alignment chart"
+  - "ousiometrics"
+  - "archetypometrics"
+  - "telegnomics"
+  - "semantic differentials"
+  - "essential meaning"
