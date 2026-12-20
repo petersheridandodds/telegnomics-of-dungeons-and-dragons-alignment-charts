@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: If you use these pages or data, please cite them as below.
 type: dataset
-title: "Telegnomics: Dungeons & Dragons alignment mapped into the dimensions of meaning and archetypes"
-version: "007"
+title: "The D&D alignment chart is a slice of essential meaning space"
+version: "008"
 date-released: 2026-12-20
 license: "CC-BY-4.0"
 url: "https://storylab.w3.uvm.edu/telegnomics/mappings/dungeons-and-dragons/"
@@ -11,6 +11,7 @@ authors:
   - family-names: "Dodds"
     given-names: "Peter Sheridan"
     affiliation: "University of Vermont"
+doi: "10.5281/zenodo.25458626"
 keywords:
   - "Dungeons & Dragons"
   - "alignment chart"

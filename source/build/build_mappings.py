@@ -40,7 +40,7 @@ if HERE not in sys.path:
 import build_site as archetypome
 import site_shell
 
-MAPPINGS_BUILD_VERSION = "007"
+MAPPINGS_BUILD_VERSION = "008"
 ARCHETYPOME_ADDRESS = "https://storylab.w3.uvm.edu/telegnomics/archetypome/"
 OUSIOME_ADDRESS = "https://storylab.w3.uvm.edu/telegnomics/ousiome/"
 
@@ -221,7 +221,7 @@ def citation_html(settings):
     bibtex = "\n".join([
         "@misc{" + key + ",",
         "  author    = {" + bibtex_authors + "},",
-        "  title     = {" + archive["title"] + "},",
+        "  title     = {" + archive["title"].replace("&", "\\&") + "},",
         "  year      = {" + str(year) + "},",
         "  publisher = {Zenodo},",
         "  doi       = {" + doi + "},",

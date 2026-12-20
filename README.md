@@ -1,8 +1,8 @@
-# Telegnomics: Dungeons & Dragons alignment mapped into the dimensions of meaning and archetypes
+# The D&D alignment chart is a slice of essential meaning space
 
 Pages and data showing that the Dungeons & Dragons alignment chart, Law to Chaos and Good to Evil, is the structure-danger plane of the essential dimensions of meaning and character, turned a quarter: an animation from the cube of meaning to the chart, a scrolling analysis in which three language-model judges place the alignment poles of Gygax (1976) and the Player's Handbook (2000) in archetype space, and histories of wargames and of the alignment chart.
 
-Version: Mappings build 007 (2026-12-20).
+Version: Mappings build 008 (2026-12-20).
 
 Live site: https://storylab.w3.uvm.edu/telegnomics/mappings/dungeons-and-dragons/
 
